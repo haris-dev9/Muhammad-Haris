@@ -1,0 +1,7 @@
+{
+  "name": "Fire and Smoke detection model",
+  "description": "A browser-based multi-class image classifier training studio. Train Logistic Regression, Random Forest, and CNN models entirely in the client, or leverage Gemini 2.5 Flash for comparison.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
